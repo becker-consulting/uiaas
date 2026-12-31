@@ -19,8 +19,8 @@
     "db:seed:remote": "wrangler d1 execute uiaas-db --remote --file=./seed.sql"
   },
   "dependencies": {
-    "@hono/swagger-ui": "^0.6.4",
-    "hono": "^5.0.5"
+    "@hono/swagger-ui": "^0.6.6",
+    "hono": "^5.0.6"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.13.2",
